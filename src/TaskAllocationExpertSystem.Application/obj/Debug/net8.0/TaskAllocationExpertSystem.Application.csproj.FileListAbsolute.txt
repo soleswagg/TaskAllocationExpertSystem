@@ -1,0 +1,15 @@
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\bin\Debug\net8.0\TaskAllocationExpertSystem.Application.deps.json
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\bin\Debug\net8.0\TaskAllocationExpertSystem.Application.dll
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\bin\Debug\net8.0\TaskAllocationExpertSystem.Application.pdb
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\bin\Debug\net8.0\TaskAllocationExpertSystem.Domain.dll
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\bin\Debug\net8.0\TaskAllocationExpertSystem.Domain.pdb
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\obj\Debug\net8.0\TaskAllocationExpertSystem.Application.csproj.AssemblyReference.cache
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\obj\Debug\net8.0\TaskAllocationExpertSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\obj\Debug\net8.0\TaskAllocationExpertSystem.Application.AssemblyInfoInputs.cache
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\obj\Debug\net8.0\TaskAllocationExpertSystem.Application.AssemblyInfo.cs
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\obj\Debug\net8.0\TaskAllocationExpertSystem.Application.csproj.CoreCompileInputs.cache
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\obj\Debug\net8.0\TaskAllo.969FBDD3.Up2Date
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\obj\Debug\net8.0\TaskAllocationExpertSystem.Application.dll
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\obj\Debug\net8.0\refint\TaskAllocationExpertSystem.Application.dll
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\obj\Debug\net8.0\TaskAllocationExpertSystem.Application.pdb
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Application\obj\Debug\net8.0\ref\TaskAllocationExpertSystem.Application.dll

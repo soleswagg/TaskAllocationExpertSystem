@@ -1,0 +1,11 @@
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\bin\Debug\net8.0\TaskAllocationExpertSystem.Domain.deps.json
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\bin\Debug\net8.0\TaskAllocationExpertSystem.Domain.dll
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\bin\Debug\net8.0\TaskAllocationExpertSystem.Domain.pdb
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\obj\Debug\net8.0\TaskAllocationExpertSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\obj\Debug\net8.0\TaskAllocationExpertSystem.Domain.AssemblyInfoInputs.cache
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\obj\Debug\net8.0\TaskAllocationExpertSystem.Domain.AssemblyInfo.cs
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\obj\Debug\net8.0\TaskAllocationExpertSystem.Domain.csproj.CoreCompileInputs.cache
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\obj\Debug\net8.0\TaskAllocationExpertSystem.Domain.dll
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\obj\Debug\net8.0\refint\TaskAllocationExpertSystem.Domain.dll
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\obj\Debug\net8.0\TaskAllocationExpertSystem.Domain.pdb
+c:\Users\user\Documents\TRPS\Курсовая\TaskAllocationExpertSystem\минимальная версия\src\TaskAllocationExpertSystem.Domain\obj\Debug\net8.0\ref\TaskAllocationExpertSystem.Domain.dll
